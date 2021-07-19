@@ -2,7 +2,7 @@ Welcome to the HttpCanary-Import wiki!
 
 **USER MANUALS**
 
-_Version 2.2.6_
+_Version 2.6.0_
 
 - [English](https://github.com/emtee40/HttpCanary-Import/tree/master/docs/v1/en-US)
 
